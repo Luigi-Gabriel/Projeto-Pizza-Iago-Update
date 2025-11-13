@@ -1,0 +1,2 @@
+Resumo do Projeto – Pizzaria do Iago
+Este projeto tem como objetivo testar e aprimorar nossos conhecimentos em desenvolvimento front-end. Está sendo desenvolvido em parceria com meu amigo Breno: eu fico responsável pela parte do front-end, utilizando HTML, CSS e JavaScript, enquanto ele trabalha na integração com o banco de dados. O principal foco é o aprendizado e a prática dos conhecimentos adquiridos.
