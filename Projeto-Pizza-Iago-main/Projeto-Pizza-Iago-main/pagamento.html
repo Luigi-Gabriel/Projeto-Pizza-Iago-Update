@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Pedido - Iago Pizzas</title>
+    <link rel="stylesheet" href="design.css">
+    
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <div class="checkout-container">
+        
+        <div class="checkout-main">
+            <h1>Finalizar Pedido</h1>
+
+            <section class="order-section">
+                <h2>1. Seu Pedido</h2>
+                <div class="order-list">
+                    
+                    <div class="order-item">
+                        <div class="item-details">
+                            <p class="item-title">Pizza de Calabresa (Grande)</p>
+                            <p class="item-price">R$ 45,00</p>
+                        </div>
+                        <div class="item-quantity">
+                            <label for="qty-1">Qtd:</label>
+                            <input type="number" id="qty-1" value="0" min="1">
+                        </div>
+                    </div>
+
+                    <div class="order-item">
+                        <div class="item-details">
+                            <p class="item-title">Pizza 4 Queijos (Média)</p>
+                            <p class="item-price">R$ 42,00</p>
+                        </div>
+                        <div class="item-quantity">
+                            <label for="qty-2">Qtd:</label>
+                            <input type="number" id="qty-2" value="0" min="1">
+                        </div>
+                    </div>
+                    
+                    <div class="order-item">
+                        <div class="item-details">
+                            <p class="item-title">Refrigerante 2L</p>
+                            <p class="item-price">R$ 10,00</p>
+                        </div>
+                        <div class="item-quantity">
+                            <label for="qty-3">Qtd:</label>
+                            <input type="number" id="qty-3" value="0" min="1">
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="payment-section">
+                <h2>2. Forma de Pagamento</h2>
+                <div class="payment-options">
+                    
+                    <div class="payment-option active" id="opt-pix">
+                        <i class="ph ph-qr-code"></i>
+                        <span>PIX</span>
+                    </div>
+
+                    <div class="payment-option" id="opt-credito">
+                        <i class="ph ph-credit-card"></i>
+                        <span>Crédito</span>
+                    </div>
+
+                    <div class="payment-option" id="opt-debito">
+                        <i class="ph ph-bank"></i>
+                        <span>Débito</span>
+                    </div>
+
+                </div>
+
+                <div class="payment-details">
+                    
+                    <div class="payment-info" id="info-pix">
+                        <p>O pagamento será via PIX Copia e Cola ou QR Code na próxima etapa.</p>
+                        <img src="./imagens/QR CODE.jpg" 
+                             alt="Exemplo de QR Code" class="qr-code-placeholder">
+                    </div>
+
+                    <div class="payment-info hidden" id="info-credito">
+                        <div class="form-group">
+                            <label for="cc-num">Número do Cartão:</label>
+                            <input type="text" id="cc-num" placeholder="0000 0000 0000 0000">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cc-exp">Validade (MM/AA):</label>
+                                <input type="text" id="cc-exp" placeholder="MM/AA">
+                            </div>
+                            <div class="form-group">
+                                <label for="cc-cvv">CVV:</label>
+                                <input type="text" id="cc-cvv" placeholder="123">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-info hidden" id="info-debito">
+                         <div class="form-group">
+                            <label for="dc-num">Número do Cartão:</label>
+                            <input type="text" id="dc-num" placeholder="0000 0000 0000 0000">
+                        </div>
+                         <div class="form-row">
+                            <div class="form-group">
+                                <label for="dc-exp">Validade (MM/AA):</label>
+                                <input type="text" id="dc-exp" placeholder="MM/AA">
+                            </div>
+                            <div class="form-group">
+                                <label for="dc-cvv">CVV:</label>
+                                <input type="text" id="dc-cvv" placeholder="123">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+        <aside class="checkout-summary">
+            <h3>Resumo da Compra</h3>
+            
+            <div class="summary-line">
+                <span>Subtotal (4 itens)</span>
+                <span>R$ 0</span>
+            </div>
+            
+            <div class="summary-line">
+                <span>Taxa de Entrega</span>
+                <span>R$ 5,00</span>
+            </div>
+            
+            <div class="summary-line total">
+                <span>Total</span>
+                <span>R$ 0</span>
+            </div>
+
+            <button class="confirm-button">
+                Finalizar Compra
+            </button>
+        </aside>
+
+    </div>   <script src="checkout.js"></script>
+
+
+</body>
+</html>
